@@ -3,7 +3,7 @@ The current slideshow is using custom code which then loads the [Bigshot](https:
 ## Functionalities
 
 ### Current
-* Slideshow mode, with timer
+* Autoplay
 * Keyboard shortcuts
 * Works on mobile, but no swipe support
 * Auto-control hide
