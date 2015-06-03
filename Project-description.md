@@ -1,5 +1,3 @@
-# Goals
-
 The goals of the Gallery app are:
 * to provide a more appealing way to visualise media files for both ownCloud and anonymous user
 * to offer a slideshow both from within the app and from the Files app
