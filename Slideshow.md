@@ -6,7 +6,7 @@ The current slideshow is using custom code which then loads the [Bigshot](https:
 * Autoplay
 * Keyboard shortcuts
 * Works on mobile, but no swipe support
-* Auto-control hide
+* Automatic controls hiding
 * Image pre-loading (1)
 * Zooming (via mouse or keyboard)
 * Full-screen mode
@@ -19,7 +19,7 @@ The current slideshow is using custom code which then loads the [Bigshot](https:
 * Swipe support on touch devices
 * Caption
 * Social sharing
-* Thumb strip
+* Thumbnails strip
 
 ## Alternatives
 Using an alternative all-in-one script would help reduce the time it takes to improve and maintain the current solution, but there will inevitably be trade-offs.
