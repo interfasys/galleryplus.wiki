@@ -32,6 +32,6 @@ This is the branch for the **current** version of ownCloud where all unmerged PR
 ## ultimatedev
 **stability:** :sunny:
 
-This is the branch for the **next** version of ownCloud where all unmerged PRs live, so that you can get test everything which is in testing.
+This is the branch for the version X of ownCloud where all unmerged PRs live, so that you can get test everything which is in testing.
 
 `$ git clone -b ultimatedev https://github.com/owncloud/galleryplus.git`
