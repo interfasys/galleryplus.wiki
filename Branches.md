@@ -3,7 +3,7 @@ Here is a short description of the different branches you can use
 ## master
 **stability:** :sunny::sunny:
 
-This is where changes are made for the **current** version of ownCloud
+This is where changes are made for the **current** stable version of ownCloud
 
 `$ git clone https://github.com/owncloud/galleryplus.git`
 
