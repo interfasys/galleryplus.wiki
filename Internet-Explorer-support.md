@@ -8,4 +8,5 @@
 
 
 1) Dimensions are missing when using img
+
 2) 32k max
