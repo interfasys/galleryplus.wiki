@@ -1,10 +1,11 @@
 |      	|     SVG     	| Back button 	| EventSource polyfill 	| Data URIs 	| Bigshot zooming 	|
 |------	|:-----------:	|:-----------:	|:--------------------:	|:---------:	|:---------------:	|
 | Edge 	|             	|             	|                      	|           	|                 	|
-| IE11 	| Some issues 	|      ✔      	|           ✔          	|     ✔     	|        ✔        	|
-| IE10 	|      ?      	|      ✔      	|           ✔          	|     ✔     	|        ✔        	|
-| IE9  	|      ?      	|      ✘      	|           ✔          	|     ✔     	|        ✔        	|
-| IE8  	|      ✘      	|      ✘      	|           ✔          	|✘ <sub>1)</sub>|        ✘        	|
+| IE11 	|✔<sub>1)</sub>|      ✔      	|           ✔          	|     ✔     	|        ✔        	|
+| IE10 	|✔<sub>1)</sub>|      ✔      	|           ✔          	|     ✔     	|        ✔        	|
+| IE9  	|✔<sub>1)</sub>|      ✘      	|           ✔          	|     ✔     	|        ✔        	|
+| IE8  	|      ✘      	|      ✘      	|           ✔          	|✘ <sub>2)</sub>|        ✘        	|
 
 
-1) 32k max
+1) Dimensions are missing when using img
+2) 32k max
