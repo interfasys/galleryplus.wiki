@@ -1,3 +1,6 @@
+# Desktop
+
+## Internet Explorer 
 |      	|     SVG     	| Back button 	| EventSource polyfill 	| Data URIs 	| Bigshot zooming 	|
 |------	|:-----------:	|:-----------:	|:--------------------:	|:---------:	|:---------------:	|
 | Edge 	|             	|             	|                      	|           	|                 	|
@@ -10,3 +13,17 @@
 1) Dimensions are missing when using img
 
 2) 32k max
+
+## Firefox
+|      	|     SVG     	| Back button 	| EventSource polyfill 	| Data URIs 	| Bigshot zooming 	|
+|------	|:-----------:	|:-----------:	|:--------------------:	|:---------:	|:---------------:	|
+|  39   |      ✔      	|      ✔      	|           ✔          	|     ✔     	|        ✔        	|
+
+## Chrome
+|      	|     SVG     	| Back button 	| EventSource polyfill 	| Data URIs 	| Bigshot zooming 	|
+|------	|:-----------:	|:-----------:	|:--------------------:	|:---------:	|:---------------:	|
+|  43   |      ✔      	|      ✔      	|           ✔          	|     ✔     	|        ✔        	|
+
+# Mobile
+
+TBD
