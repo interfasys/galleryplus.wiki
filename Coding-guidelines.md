@@ -1,3 +1,10 @@
+## In General
+
+Make it easier to review
+
+* Keep method [cyclomatic complexity](https://en.wikipedia.org/wiki/Cyclomatic_complexity) below 5.
+* Keep methods short, below 20 lines
+
 ## Translations
 
 ### Concatenated string cannot be processed by the l10n tools
