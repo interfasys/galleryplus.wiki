@@ -24,7 +24,7 @@ t('gallery',"This is my very long string, that I want to split");
 
 ## Tips
 
-PHP uses a short-circuit evaluation technique when looking at conditions
+PHP uses a [short-circuit evaluation](https://en.wikipedia.org/wiki/Short-circuit_evaluation) technique when looking at conditions
 
 ```
 if (conditionA && conditionB)
