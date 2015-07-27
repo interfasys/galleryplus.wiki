@@ -21,3 +21,13 @@ t('gallery',"This is my very long" +
 ```
 t('gallery',"This is my very long string, that I want to split");
 ```
+
+## Tips
+
+PHP uses a short-circuit evaluation technique when looking at conditions
+
+```
+if (conditionA && conditionB)
+```
+
+If conditionA is false, conditionB will never be tested.
