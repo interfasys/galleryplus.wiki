@@ -1,3 +1,5 @@
+# ownCloud Gallery documentation
+
 ## Goals
 
 The goals of the Gallery app are:
