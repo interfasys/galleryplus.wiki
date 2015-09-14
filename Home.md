@@ -7,7 +7,7 @@ The goals of the Gallery app are:
 * to offer a slideshow both from within the app and from the Files app
 
 It is not
-* a thumbnail view of files (no pdf, fonts, office doc, etc. previews)
+* a grid/thumbnail view of files (no pdf, fonts, office doc, etc. previews)
 
 ## Target
 
