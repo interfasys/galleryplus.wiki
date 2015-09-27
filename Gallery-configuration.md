@@ -79,7 +79,7 @@ sorting:
 
 Used to configure the app. Only supported if `gallery.cnf` is placed in the root of the instance
 
-* `external_shares`: set it to yes in your root configuration file if you want to be able to load images coming from external clouds
+* `external_shares`: set it to yes in your root configuration file if you want to be able to load images stored on external locations, when using the `files_external` app
 * `native_svg`: set it to yes in your root configuration file if you want to be able to see SVG images rendered by the browser. This may represent a security risk if you can't fully trust your SVG files
 * `background_colour_toggle`: set it to yes in your root configuration file if you want to have an additional button in the slideshow, enabling you to toggle the colour of the background of the transparent images you're viewing between black and white
 
