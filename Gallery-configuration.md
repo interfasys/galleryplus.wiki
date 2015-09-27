@@ -1,7 +1,5 @@
 It's possible to configure a Gallery album via a simple text file named **gallery.cnf** which contains parameters structured using the [Yaml](https://en.wikipedia.org/wiki/YAML) markup language.
 
-**Note: You need to refresh the browser after changing your configuration if you want to see the changes in the Files app**
-
 # Features
 
 The following features are currently implemented:
@@ -29,6 +27,15 @@ The following features are currently implemented:
 ## File
 
 The file has to be named **`gallery.cnf`**
+
+`gallery.cnf` is not a file with is used globally and which requires administrative privileges, it's a file which can be placed by users in various locations in their folders hierarchy.
+
+To enable features, it has to be placed in the user's top folder, symbolised in the Web
+GUI by the home icon and it will end up being placed in `data/<user>/files/`.
+
+To configure an album, the file will be placed in the album itself. 
+
+**Note: You need to refresh the browser after changing your configuration if you want to see the changes in the Files app**
 
 ### Format
 
