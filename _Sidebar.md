@@ -6,6 +6,7 @@
 	* [[Shortcuts]]
 	* [[Slideshow]]
 	* [Migrating from Gallery+ and vice versa](Migrating-from-Gallery--and-vice-versa)
+	* [Known issues](Known-issues)
 * Configuration
 	* [Gallery configuration](Gallery-configuration)
 	* [How to ignore folders](How-to-ignore-folders)
