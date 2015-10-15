@@ -24,3 +24,5 @@
 	* [Behavioural, functional and unit testing-suite](Behavioural,-functional-and-unit-testing-suite)
 	* [API doc and code coverage report](https://owncloud.github.io/gallery/)
 	* [Travis CI configuration](Travis-CI-configuration)
+	* [Acceptance tests](Acceptance-tests)
+		* [[Breadcrumbs]]
