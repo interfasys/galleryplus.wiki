@@ -2,6 +2,8 @@
 
 **This can change at any time before the official launch. Use it to test your apps and provide feedback and do contact @oparoz so that we can discuss changes**
 
+Enhancement proposal: https://github.com/owncloud/gallery/issues/408
+
 ## General
 
 * Versioning will happen using headers
