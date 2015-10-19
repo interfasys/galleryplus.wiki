@@ -38,7 +38,7 @@ Gives the list of files found in the folder given as argument and lets you downl
 ## Preview API
 Gives you a list of base64 encoded thumbnails when you connect to the thumbnails endpoint using EventSource and gives you a resized preview when you use the preview endpoint
 
-### `/api/preview/thumbnails`
+### `/api/thumbnails`
 
 #### Parameters
 * *`string`* `ids` the ID of the files of which we need thumbnail previews of
