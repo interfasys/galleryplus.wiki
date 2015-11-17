@@ -7,4 +7,4 @@ This will be implemented via https://github.com/owncloud/galleryplus/issues/128
 Make sure to add your own, so that developers can get an idea of what users need
 
 * Advanced settings. Reveal the app's hidden settings via the app's setting menu
-* Files sharing hacking. Add additional functionalities to the Sharing menu in the Files app
+* Add entries to the action menu
