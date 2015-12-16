@@ -25,8 +25,8 @@ The current slideshow is using custom code which then loads the [Bigshot](https:
 Using an alternative all-in-one script would help reduce the time it takes to improve and maintain the current solution, but there will inevitably be trade-offs.
 
 ### 
-* PhotoSwipe https://github.com/owncloud/galleryplus/issues/158
-* Fotorama https://github.com/owncloud/galleryplus/issues/94
+* PhotoSwipe https://github.com/owncloud/gallery/issues/158
+* Fotorama https://github.com/owncloud/gallery/issues/94
 
 
 
