@@ -1,5 +1,7 @@
 # WARNING - BETA QUALITY
 
+## This feature is not yet available in production
+
 ## Create thumbnails
 
 * for a user
