@@ -1,5 +1,7 @@
 # WARNING - BETA QUALITY
 
+## This feature is not yet available in production
+
 ## Delete thumbnails
 
 Very useful to cleanup after a user leaves the instance. My Gallery+ demo instance had 3.7GB of thumbnails at one point. It can quickly add up
