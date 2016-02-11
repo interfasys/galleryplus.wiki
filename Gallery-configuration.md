@@ -6,8 +6,8 @@ The following features are currently implemented:
 
 ## General
 
-* Enabling native SVG support
-* Enabling access to external shares
+* Enabling native SVG support, letting browsers render SVG files directly
+* Enabling access to external shares which have been added via the `files_external` app
 
 ## Albums 
 
@@ -30,7 +30,7 @@ The file has to be named **`gallery.cnf`**
 
 `gallery.cnf` is not a file with is used globally and which requires administrative privileges, it's a file which can be placed by users in various locations in their folders hierarchy.
 
-To enable features, it has to be placed in the user's top folder, symbolised in the Web
+To enable features, it has to be placed in the user's top folder, also called root folder, symbolised in the Web
 GUI by the home icon and it will end up being placed in `data/<user>/files/`.
 
 To configure an album, the file will be placed in the album itself. 
@@ -77,7 +77,7 @@ sorting:
 
 ### Global features
 
-Used to configure the app. Only supported if `gallery.cnf` is placed in the root of the instance
+Used to configure the app. Only supported if `gallery.cnf` is placed in the top folder (home in the GUI)
 
 * `external_shares`: set it to yes in your root configuration file if you want to be able to load images stored on external locations, when using the `files_external` app
 * `native_svg`: set it to yes in your root configuration file if you want to be able to see SVG images rendered by the browser. This may represent a security risk if you can't fully trust your SVG files
@@ -155,7 +155,7 @@ information:
 
 ## Load images from external clouds
 
-**Features can only be defined in the root folder**
+**Features can only be defined in the top folder (home in the GUI)**
 
 You can add standard configuration items to the same configuration file
 
@@ -169,7 +169,7 @@ features:
 
 ## Enabling native SVG
 
-**Special features can only be defined in the root folder**
+**Special features can only be defined in the top folder (home in the GUI)**
 
 You can add standard configuration items to the same configuration file
 
