@@ -17,6 +17,7 @@
 	* [Create Thumbnails](Create-Thumbnails)
 	* [Delete Thumbnails](Delete-Thumbnails)
 * Developers
+	* [[GSoC-2016]]
 	* [Coding guidelines](Coding-guidelines)
 	* [Libaries](Libaries)
 	* [RESTful API](RESTful-API)
