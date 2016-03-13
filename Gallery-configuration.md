@@ -145,7 +145,8 @@ This also shows you the syntax you can use to spread a description over multiple
 ---
 # Gallery configuration file
 information:
-  description: | # La Maison Bleue, Winter '16
+  description: | 
+    # La Maison Bleue, Winter '16
     This is our Winter 2016 collection shot in **Kyoto**
     Visit out [website](http://www.secretdesigner.ninja) for more information
   copyright: Copyright 2015 La Maison Bleue, France
