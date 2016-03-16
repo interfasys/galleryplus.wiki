@@ -1,6 +1,6 @@
 Plugins are a nice way to introduce additional features without altering or overloading the basic looks and functionalities of the app and they're easy to install and manage.
 
-This will be implemented via https://github.com/owncloud/galleryplus/issues/128
+This will be implemented via https://github.com/owncloud/gallery/issues/128
 
 ### A few ideas
 
