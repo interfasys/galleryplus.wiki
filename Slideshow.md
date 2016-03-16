@@ -1,4 +1,4 @@
-The current slideshow is using custom code which then loads the [Bigshot](https://bitbucket.org/leo_sutic/bigshot/) library to offer the zooming and full-screen capabilities.
+The current slideshow is using custom code which then loads the Bigshot library to offer the zooming and full-screen capabilities.
 
 ## Functionalities
 
