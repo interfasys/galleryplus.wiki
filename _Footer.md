@@ -1,0 +1,1 @@
+![GSoC 2016](https://developers.google.com/open-source/gsoc/resources/downloads/GSoC2016Logo.jpg)
