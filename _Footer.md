@@ -1,2 +1,2 @@
-![ownCloud 9.0](https://raw.githubusercontent.com/owncloud/promo/master/Release%20banners/ownCloud-release-728x90%402x.png)
-![GSoC 2016](https://developers.google.com/open-source/gsoc/resources/downloads/GSoC2016Logo.jpg)
+[![ownCloud 9.0](https://raw.githubusercontent.com/owncloud/promo/master/Release%20banners/ownCloud-release-728x90%402x.png)](https://owncloud.org/features/)
+[![GSoC 2016](https://developers.google.com/open-source/gsoc/resources/downloads/GSoC2016Logo.jpg)](https://github.com/owncloud/gallery/wiki/GSoC-2016)
