@@ -5,6 +5,13 @@ Make it easier to review
 * Keep method [cyclomatic complexity](https://en.wikipedia.org/wiki/Cyclomatic_complexity) below 5.
 * Keep methods short, below 20 lines
 
+## IDE
+
+We prefer to use PHPStorm. It's free for students and affordable for others. It lets you run the command you need to participate in this project and offers advanced features such as re-factoring.
+
+Here is a sample code style config you can use:
+https://github.com/owncloud/gallery/wiki/PHPstorm-code-style-config
+
 ## Naming
 
 * Use meaningful method and variable names
