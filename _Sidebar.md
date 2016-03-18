@@ -19,6 +19,7 @@
 * Developers
 	* [[GSoC-2016]]
 	* [Coding guidelines](Coding-guidelines)
+		* [PHPstorm code style config](PHPstorm-code-style-config)
 	* [Libaries](Libaries)
 	* [RESTful API](RESTful-API)
 	* [Plugin ideas](Plugin-ideas)
