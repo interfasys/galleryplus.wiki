@@ -8,3 +8,4 @@ Make sure to add your own, so that developers can get an idea of what users need
 
 * Advanced settings. Reveal the app's hidden settings via the app's setting menu
 * Add entries to the action menu
+* Add a picture editor
