@@ -19,7 +19,9 @@ https://github.com/owncloud/gallery/wiki/PHPstorm-code-style-config
 
 ## PHP
 
-### short-circuit evaluation
+You can use this tool to test the output of your PHP scripts: https://3v4l.org/
+
+### Short-circuit evaluation
 
 PHP uses a [short-circuit evaluation](https://en.wikipedia.org/wiki/Short-circuit_evaluation) technique when looking at conditions
 
