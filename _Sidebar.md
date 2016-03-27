@@ -23,6 +23,7 @@
 	* [Libaries](Libaries)
 	* [RESTful API](RESTful-API)
 	* [Plugin ideas](Plugin-ideas)
+	* [Extending the [+] menu](https://github.com/owncloud/gallery/wiki/Extending-the-%5B-%5D-menu)
 	* [Behavioural, functional and unit testing-suite](Behavioural,-functional-and-unit-testing-suite)
 	* [API doc and code coverage report](https://owncloud.github.io/gallery/)
 	* [Travis CI configuration](Travis-CI-configuration)
