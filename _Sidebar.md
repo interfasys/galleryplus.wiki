@@ -29,3 +29,4 @@
 	* [Travis CI configuration](Travis-CI-configuration)
 	* [Acceptance tests](Acceptance-tests)
 		* [[Breadcrumbs]]
+	* [[Stats]]
