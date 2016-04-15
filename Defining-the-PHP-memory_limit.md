@@ -6,8 +6,6 @@ If you get a message like this one,
 
 it is likely that you have a PHP `memory_limit` set too low for your needs. Image processing requires a lot of memory.
 
-### Understanding your requirements
-
 Here is a quick Bytes to MegaBytes conversion table to make more sense out of these large numbers
 
 | Bytes      | MegaBytes |
@@ -21,9 +19,22 @@ Here is a quick Bytes to MegaBytes conversion table to make more sense out of th
 | 536870912  | 512       |
 | 1073741824 | 1024      |
 
+### Understanding your requirements
+
 In order to understand what your memory requirements might be, you should visit this website which lets you input an image's dimensions and the target size and will calculate how much memory the operation will require:
 
 http://www.dotsamazing.com/en/labs/phpmemorylimit
+
+### Some examples
+
+| MegaPixel  | MegaBytes |
+|------------|-----------|
+| 14.1    | 99         |
+| 12.2   | 87        |
+| 8.7   | 66        |
+
+
+All those numbers are on top of what the process is already using for its normal operation 30-60MB
 
 ### Adjusting the limit
 
