@@ -27,7 +27,9 @@ http://www.dotsamazing.com/en/labs/phpmemorylimit
 
 ### Some examples
 
-| MegaPixel  | MegaBytes |
+Those are the memory requirements when resizing to the default 2048x2048
+
+| MegaPixels  | MegaBytes |
 |------------|-----------|
 | 14.1    | 99         |
 | 12.2   | 87        |
