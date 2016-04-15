@@ -36,7 +36,7 @@ Those are the memory requirements when resizing to the default 2048x2048
 | 8.7   | 66        |
 
 
-All those numbers are on top of what the process is already using for its normal operation 30-60MB
+All those numbers are on top of what the process is already using for its normal operations. Usually 30-60MB
 
 ### Adjusting the limit
 
