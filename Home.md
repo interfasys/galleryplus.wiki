@@ -1,4 +1,4 @@
-# ownCloud/Nextcloud Gallery documentation
+# ownCloud Gallery documentation
 
 ## Goals
 
